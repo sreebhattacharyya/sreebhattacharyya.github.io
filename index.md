@@ -74,6 +74,7 @@ I also love reading and writing (without AI, in an inefifficient manner), and am
 3. *[The Japanese Wife](https://www.rottentomatoes.com/m/japanese_wife)* by Rituparno Ghosh
 4. *[C/O Kancharapalem](https://www.rottentomatoes.com/m/co_kancharapalem)* by Venkatesh Maha
 5. *[Kishkindha Kandam](https://www.rottentomatoes.com/m/kishkindha_kandam)* by Dinjith Ayyathan
+6. *[Everything Everywhere All at Once](https://www.rottentomatoes.com/m/everything_everywhere_all_at_once)* by the Daniels
 
 </div>
 
