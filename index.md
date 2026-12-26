@@ -12,13 +12,16 @@ Prior to joining my PhD, I was a Software Engineer at [Microsoft, India](https:/
 
 As an undergraduate student, I was fortunate to have been advised by [Prof. Chris Biemann](https://www.inf.uni-hamburg.de/en/inst/ab/lt/people/chris-biemann.html) and [Dr. Abhik Jana](https://www.iitbbs.ac.in/profile.php/abhik/) at the University of Hamburg, for my internship as a DAAD WISE Scholar. I worked on improving lexical resources for low-resource languages during this internship. For my undergraduate thesis at IIEST, I worked on applications of graph learning, and explored areas like medical diagnosis using GNNs, and social network analysis.
 
-Besides academics, I love music in any and every form. I trained in Indian classical and folk music vocals for almost 2 decades, often performing professionally in India. I also enjoy theatre, and was part of a professional group for over 6 years. I also love reading and writing (without AI, in an inefifficient manner). I have also come to believe that I love struggling at new activities (especially sports), and that this as a general habit has a positive payoff when doing open-ended research! 
+Besides academics, I love music in any and every form. I trained in Indian classical and folk music vocals for almost 2 decades, often performing professionally in India. I also enjoy acting, having acted both on stage and on camera. I was part of [this professional theatre group](https://en.wikipedia.org/wiki/Sayak) in India for over 6 years, and was also part of [this hit regional show](https://en.wikipedia.org/wiki/Subarnalata)! 😄 Consequently, I also like watching films and am trying to motivate myself to watch better films by keeping track [here](#films).
+
+I also love reading and writing (without AI, in an inefifficient manner), and am trying to read more by keeping track [here](#reading-list). I have also come to believe that I love struggling at new activities (especially sports), and that this as a general habit has a positive payoff when doing open-ended research!
 
 ## News
 
 <div class="news-scroll" markdown="1">
 
-- **[Sept. 2026]** New (version of) [preprint](https://arxiv.org/abs/2508.05880v3) on concept-level homogeneity in LLMs when behaviorally representing emotions.
+- **[Dec. 2026]** "[Too Categorical to be Human: Emotion Concepts in LLMs and Humans](https://arxiv.org/pdf/2508.05880)" accepted to ICLR 2027! 🎉
+- **[Dec. 2026]** Attending NeurIPS Atlanta!
 - **[Sept. 2026]** Work on [self-assessments for calibration/uncertainty quantification](https://arxiv.org/abs/2605.07806) accepted to NeurIPS 2026 Main Conference! 
 - **[Aug 2026]** Work on self-assessments in LLMs to be presented at WAB Workshop (COLM '26)! 🌉
 - **[May 2026]** Starting as a Research Scientist Intern at Meta Reality Labs Research, in Redmond! 
@@ -37,4 +40,45 @@ Besides academics, I love music in any and every form. I trained in Indian class
 </div>
 
 {% include_relative _includes/publications.md %}
+
+<h2 id="miscellaneous">Miscellaneous</h2>
+
+<div class="misc-grid" markdown="1">
+
+<div class="misc-card" markdown="1">
+
+<h3 id="reading-list">📚 My Reading List</h3>
+<p class="misc-sub">Anything I read outside of work</p>
+
+<div class="misc-list" markdown="1">
+
+1. *[A Brief History of Intelligence: Why the Evolution of the Brain Holds the Key to the Future of AI](https://www.goodreads.com/book/show/67354032-a-brief-history-of-intelligence)* by Max Bennett <span class="misc-year">(2026)</span>
+2. <span class="misc-fav">My new favorite!!!</span> *[Breaking Through: My Life in Science](https://www.goodreads.com/en/book/show/123025953-breaking-through)* by [Katalin Karikó](https://www.goodreads.com/author/show/30440821.Katalin_Karik_) <span class="misc-year">(2025/26)</span>
+3. *[Educated](https://www.goodreads.com/book/show/35133922-educated?ref=nav_sb_ss_1_8)* by Tara Westover <span class="misc-year">(2026)</span>
+4. *[Emotional Intelligence: Why It Can Matter More Than IQ](https://www.goodreads.com/book/show/26329)* by Daniel Goleman <span class="misc-year">(2026)</span>
+5. *[Cosmos](https://www.goodreads.com/en/book/show/55030.Cosmos)* by Carl Sagan <span class="misc-year">(2026)</span>
+
+</div>
+
+</div>
+
+<div class="misc-card" markdown="1">
+
+<h3 id="films">🎬 Good Films I Watched Recently</h3>
+<p class="misc-sub">Does not represent the full year</p>
+
+<div class="misc-list" markdown="1">
+
+1. *Midday Meal* by Majid Majidi (at the [international film festival](https://www.kiff.in/) in my city Kolkata)
+2. *[La Bola Negra](https://www.rottentomatoes.com/m/la_bola_negra)* by "Los Javis" (also at the [international film festival](https://www.kiff.in/) in my city Kolkata)
+3. *[The Japanese Wife](https://www.rottentomatoes.com/m/japanese_wife)* by Rituparno Ghosh
+4. *[C/O Kancharapalem](https://www.rottentomatoes.com/m/co_kancharapalem)* by Venkatesh Maha
+5. *[Kishkindha Kandam](https://www.rottentomatoes.com/m/kishkindha_kandam)* by Dinjith Ayyathan
+
+</div>
+
+</div>
+
+</div>
+
 

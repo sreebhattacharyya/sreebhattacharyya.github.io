@@ -33,11 +33,11 @@ main:
     notes: 
     image: assets/img/Memorability_image.png
 
-  - title: "Do Machines Think Emotionally? Cognitive Appraisal Analysis of Large Language Models"
+  - title: "Too Categorical to be Human: Emotion Concepts in LLMs and Humans"
     authors: <strong>Sree Bhattacharyya</strong>, Evgenii Kuriabov, Lucas Craig, Tharun Dilliraj, Jia Li, Reginald Adams, James Z. Wang
-    conference_short: Under Review
-    conference: Women in Machine Learning Workshop at NeurIPS 2025
-    pdf: https://arxiv.org/abs/2508.05880v1
+    conference_short: ICLR 2027
+    conference: The Fifteenth International Conference on Learning Representations (ICLR 2027) (Presented at the WiML Workshop at NeurIPS 2025)
+    pdf: https://arxiv.org/pdf/2508.05880
     code: 
     page: 
     bibtex: 
