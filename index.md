@@ -65,7 +65,7 @@ I also love reading and writing (without AI, in an inefifficient manner), and am
 <div class="misc-card" markdown="1">
 
 <h3 id="films">🎬 Good Films I Watched Recently</h3>
-<p class="misc-sub">Does not represent the full year</p>
+<p class="misc-sub">In no particular order</p>
 
 <div class="misc-list" markdown="1">
 
